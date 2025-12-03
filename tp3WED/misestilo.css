@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+ line-height: 1.4;
+background-color: rgb(245, 152, 12);
+font-family: "Public Sans", sans-serif;
+cursor: url('cursor.png'), auto;
+}
+h1, h2, h3 {
+font-family: "Press Start 2P", system-ui;
+}
+h1{
+    font-size: 5vw;
+    text-align: center;
+}
+h2{
+    font-size: 3vw;
+    text-align: center;
+}
+h3{
+font-size: 2vw;
+text-align: center;
+}
+
+main{
+background-color: rgb(255, 180, 17);
+width: 800px;
+max-width: 95%;
+margin: 0 auto 0 auto;
+
+}
+
+header,footer{
+background-color: white;
+color: black;
+padding: 30px;
+text-align: center;
+}
+
+nav ul{
+    list-style: none;
+}
+nav li{
+    display: inline;
+}
+nav a{
+    text-decoration: none;
+     color: black;
+      padding: 15px 10px;
+    background-color: white;
+    border-bottom: 1px solid black;
+   border-right: 1px solid black;
+   line-height: 1;
+   font-size: 2vw;
+}
+nav a:hover{
+    color: rgb(228, 121, 0);
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+}
+
+section{
+display: block;
+padding: 10px;
+}
+
+img:not(.d-block){
+display: block;
+margin: 0 auto;
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon{
+    filter: invert(1)
+}
+
+.centrado{
+display: block;
+margin: 0 auto;
+width: 80%;
+border: 1px solid black;
+
+}
+.adaptable{
+display: block;
+width: 100%;
+border: 1px solid black;
+}
+
+@media screen and (max-width: 600px){
+    header, footer{
+        padding: 20px;
+    }
+    section {
+        display: block;
+    }
+}
